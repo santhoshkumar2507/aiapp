@@ -1,0 +1,20 @@
+#home::before {
+  content: ""; /* REQUIRED */
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.6); /* adjust darkness */
+  z-index: 1;
+}
+#home{
+    font-family: "Baumans", system-ui;
+
+  background-image: url("https://images.pexels.com/photos/139303/pexels-photo-139303.jpeg?auto=compress&cs=tinysrgb&w=1200");
+  background-size: cover;
+
+  background-position: center;
+  background-repeat: no-repeat;
+}
+#home > * {
+  position: relative;
+  z-index: 2;
+}

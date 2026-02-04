@@ -1,0 +1,113 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Baumans&family=Edu+QLD+Hand:wght@400..700&family=Fugaz+One&family=Iceland&family=Italianno&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Mozilla+Headline:wght@200..700&family=Pacifico&family=Rouge+Script&family=Saira+Stencil+One&family=Silkscreen:wght@400;700&family=Story+Script&family=Tangerine:wght@400;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Edu+QLD+Hand:wght@400..700&family=Fugaz+One&family=Iceland&family=Italianno&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Mozilla+Headline:wght@200..700&family=Pacifico&family=Rouge+Script&family=Saira+Stencil+One&family=Silkscreen:wght@400;700&family=Story+Script&family=Tangerine:wght@400;700&display=swap');
+.pacifico-regular {
+  font-family: "Pacifico", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+.baumans-regular {
+  font-family: "Baumans", system-ui;
+  font-weight: 400;
+  font-style: normal;
+}
+input{
+  outline: none;
+}
+
+#name{
+    font-family: "Pacifico", cursive;
+}
+#signin,#signup{
+        font-family: "Baumans", system-ui;
+
+}
+#demo1{
+       font-family: "Baumans", system-ui;
+
+
+
+}
+#pg1 {
+  position: relative; 
+  
+  text-transform: capitalize;
+  min-height: 100vh;
+   
+ font-family: "Baumans", system-ui;
+
+  background-image: url("https://images.pexels.com/photos/139303/pexels-photo-139303.jpeg?auto=compress&cs=tinysrgb&w=1200");
+  background-size: cover;
+  
+
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+
+/* Dark overlay */
+#pg1::before {
+  content: ""; /* REQUIRED */
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.6); /* adjust darkness */
+  z-index: 1;
+}
+
+/* Content above overlay */
+#pg1 > * {
+  position: relative;
+  z-index: 2;
+}
+button{
+  cursor: pointer;
+         font-family: "Baumans", system-ui;
+
+
+}
+input{
+         font-family: "Baumans", system-ui;
+         text-transform: capitalize;
+
+}
+#img1{
+    border: 6px solid white;
+
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-image: url("https://plus.unsplash.com/premium_photo-1661914240950-b0124f20a5c1?w=900&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8dG9reW98ZW58MHx8MHx8fDA%3D");
+}
+#img4{
+    border: 6px solid white;
+
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-image: url("https://images.unsplash.com/photo-1598714673521-98d539a175f4?w=900&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8N3x8cGxhY2VzfGVufDB8fDB8fHww");
+}
+#img2{
+    border: 6px solid white;
+
+   background-size: cover;
+  background-repeat: no-repeat;
+  background-image: url("https://images.unsplash.com/photo-1570097703229-b195d6dd291f?w=900&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8ZWlmZmVsJTIwdG93ZXJ8ZW58MHx8MHx8fDA%3D");
+}
+#img6{
+    border: 6px solid white;
+
+    background-size: cover;
+  background-repeat: no-repeat;
+  background-image: url("https://plus.unsplash.com/premium_photo-1675756583711-ce312872227b?w=900&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NTN8fHBsYWNlc3xlbnwwfHwwfHx8MA%3D%3D");
+}
+#img3{
+    border: 6px solid white;
+
+   background-size: cover;
+  background-repeat: no-repeat;
+  background-image: url("https://images.unsplash.com/photo-1551918120-9739cb430c6d?w=900&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTF8fG1hbGRpdmVzfGVufDB8fDB8fHww");
+}
+#img5{
+  border: 6px solid white;
+   background-size:cover;
+  background-repeat: no-repeat;
+  background-image: url("https://images.unsplash.com/photo-1549877452-9c387954fbc2?w=900&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Nnx8cGxhY2VzfGVufDB8fDB8fHww");
+}
